@@ -16,6 +16,8 @@ use crate::voices::Voice;
 pub const OSCILLATOR_COUNT: usize = 9;
 /// Vibrato rate in Hz (singers' vibrato is typically ~5-7 Hz)
 const LFO_FREQ: f32 = 5.5;
+/// Time constant (s) for gliding oscillator amplitudes to new values, to avoid clicks
+const AMP_SMOOTHING_SECS: f32 = 0.01;
 
 pub struct SingingMaterialsVoice<'a> {
     sample_rate: u32,
@@ -29,6 +31,8 @@ pub struct SingingMaterialsVoice<'a> {
     peaks_by_species: &'a PeaksBySpecies,
     mix: f32,
     osc_amps: [f32; OSCILLATOR_COUNT],
+    /// amplitudes actually applied, gliding towards `osc_amps`
+    smoothed_amps: [f32; OSCILLATOR_COUNT],
     base_lfo_amp: f32,
 
     pub envelope: Option<ADSREnvelope>,
@@ -75,6 +79,7 @@ impl<'a> SingingMaterialsVoice<'a> {
             peaks_by_species,
             mix: 0.5,
             osc_amps: densities,
+            smoothed_amps: densities,
             base_lfo_amp: 0.5,
             envelope,
             on: Arc::clone(&on),
@@ -261,6 +266,7 @@ impl<'a> Clone for SingingMaterialsVoice<'a> {
             peaks_by_species: self.peaks_by_species,
             mix: self.mix,
             osc_amps: self.osc_amps,
+            smoothed_amps: self.smoothed_amps,
             base_lfo_amp: self.base_lfo_amp,
             envelope: self.envelope.clone(),
             on: Arc::clone(&on),
@@ -298,10 +304,14 @@ impl<'a> Iterator for SingingMaterialsVoice<'a> {
             .and_then(|envelope| envelope.next())
             .unwrap_or(1.0);
 
+        // one-pole glide towards target amplitudes so material/species/mix changes don't click
+        let k = 1.0 / (AMP_SMOOTHING_SECS * self.sample_rate as f32);
         let mut sample = 0.0;
         for i in 0..OSCILLATOR_COUNT {
-            if self.peaks_by_species.peaks.len() > i {
-                sample += self.osc_amps[i] * self.oscillators[i].next_sample();
+            self.smoothed_amps[i] += (self.osc_amps[i] - self.smoothed_amps[i]) * k;
+            // oscillators beyond the current peak count fade out rather than being cut off
+            if self.smoothed_amps[i] > 1e-5 || self.peaks_by_species.peaks.len() > i {
+                sample += self.smoothed_amps[i] * self.oscillators[i].next_sample();
             }
         }
 
