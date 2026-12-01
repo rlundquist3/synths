@@ -1,4 +1,5 @@
 use core::sync::atomic::AtomicBool;
+use core::f32::consts::PI;
 use core::{array, f32};
 
 use alloc::sync::Arc;
@@ -13,6 +14,8 @@ use crate::oscillator::{Oscillator, Waveform};
 use crate::voices::Voice;
 
 pub const OSCILLATOR_COUNT: usize = 9;
+/// Vibrato rate in Hz (singers' vibrato is typically ~5-7 Hz)
+const LFO_FREQ: f32 = 5.5;
 
 pub struct SingingMaterialsVoice<'a> {
     sample_rate: u32,
@@ -35,10 +38,13 @@ pub struct SingingMaterialsVoice<'a> {
 impl<'a> SingingMaterialsVoice<'a> {
     pub fn new(envelope: Option<ADSREnvelope>) -> Self {
         let mut osc = Oscillator::new(Waveform::Sine);
-        osc.set_lfo_freq(10.0);
+        osc.set_lfo_freq(LFO_FREQ);
         let mut oscillators: Vec<Oscillator, OSCILLATOR_COUNT> = Vec::new();
-        for _ in 0..OSCILLATOR_COUNT {
-            oscillators.push(osc.clone()).ok();
+        for i in 0..OSCILLATOR_COUNT {
+            // spread LFO phases evenly so the oscillators don't all wobble in lockstep
+            let mut o = osc.clone();
+            o.set_lfo_phase(2.0 * PI * i as f32 / OSCILLATOR_COUNT as f32);
+            oscillators.push(o).ok();
         }
 
         let peaks_by_temp = MATERIALS[0]

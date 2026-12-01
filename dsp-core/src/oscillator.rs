@@ -95,6 +95,17 @@ impl Oscillator {
         }
     }
 
+    /// Sets the LFO's phase in radians, e.g. to put several oscillators' LFOs out of phase
+    pub fn set_lfo_phase(&mut self, phase: f32) {
+        if let Some(lfo) = self.lfo.as_mut() {
+            let mut phase = phase % (2.0 * PI);
+            if phase < 0.0 {
+                phase += 2.0 * PI;
+            }
+            lfo.set_phase(phase);
+        }
+    }
+
     pub fn next_phase(&mut self) -> f32 {
         let mut delta = self.phase_delta;
 
