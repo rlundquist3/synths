@@ -18,6 +18,8 @@ mod data;
 pub mod types;
 pub mod voice;
 
+use data::MATERIALS;
+
 const VOICE_COUNT: usize = 6;
 
 pub struct SingingMaterials<'a> {
@@ -43,7 +45,7 @@ impl<'a> SingingMaterials<'a> {
             headroom_gain,
             envelope,
             parameters: vec![
-                Parameter::new("Material", 0.0, 1.0, (0.0, 3.0)),
+                Parameter::new("Material", 0.0, 1.0, (0.0, (MATERIALS.len() - 1) as f32)),
                 Parameter::new("Wave", 1.0, 1.0, (1.0, 4.0)),
                 Parameter::new("Species", 0.0, 1.0, (0.0, 3.0)),
                 Parameter::new("Temp", 0.0, 1.0, (0.0, 2.0)),

@@ -1340,4 +1340,403 @@ pub const MATERIALS: &[Material] = &[
             },
         ],
     },
+    Material {
+        mp_id: "mp-2815",
+        name: "molybdenite",
+        peaks_by_temp: &[
+            PeaksByTemp {
+                temp: 0,
+                formatted_temp: "athermal",
+                peaks_by_species: &[
+                    PeaksBySpecies {
+                        species: "Mo",
+                        peaks: &[
+                            Peak {
+                                freq_ratio: 0.10030395136778116,
+                                width_ratio: 0.6322188449848024,
+                                density: 0.023937469467513434,
+                            },
+                            Peak {
+                                freq_ratio: 0.47720364741641336,
+                                width_ratio: 0.1519756838905775,
+                                density: 0.1416707376648754,
+                            },
+                            Peak {
+                                freq_ratio: 0.5927051671732523,
+                                width_ratio: 0.03343465045592705,
+                                density: 0.13873961895456763,
+                            },
+                            Peak {
+                                freq_ratio: 1.0,
+                                width_ratio: 0.0243161094224924,
+                                density: 0.48851978505129456,
+                            },
+                            Peak {
+                                freq_ratio: 1.082066869300912,
+                                width_ratio: 0.02735562310030395,
+                                density: 0.19247679531021006,
+                            },
+                            Peak {
+                                freq_ratio: 1.2127659574468086,
+                                width_ratio: 0.5258358662613982,
+                                density: 0.014655593551538835,
+                            },
+                        ],
+                    },
+                    PeaksBySpecies {
+                        species: "S",
+                        peaks: &[
+                            Peak {
+                                freq_ratio: 0.11301369863013698,
+                                width_ratio: 16.126712328767123,
+                                density: 0.006592146746918888,
+                            },
+                            Peak {
+                                freq_ratio: 0.5102739726027398,
+                                width_ratio: 0.07876712328767123,
+                                density: 0.04356549154485526,
+                            },
+                            Peak {
+                                freq_ratio: 0.6678082191780822,
+                                width_ratio: 0.030821917808219176,
+                                density: 0.030381198051017484,
+                            },
+                            Peak {
+                                freq_ratio: 0.9006849315068494,
+                                width_ratio: 0.08561643835616438,
+                                density: 0.10375465749498423,
+                            },
+                            Peak {
+                                freq_ratio: 1.0,
+                                width_ratio: 0.02054794520547945,
+                                density: 0.2866150759529951,
+                            },
+                            Peak {
+                                freq_ratio: 1.1267123287671232,
+                                width_ratio: 0.0273972602739726,
+                                density: 0.25709372312983664,
+                            },
+                            Peak {
+                                freq_ratio: 1.2191780821917808,
+                                width_ratio: 0.023972602739726026,
+                                density: 0.26339925480080256,
+                            },
+                            Peak {
+                                freq_ratio: 1.3664383561643836,
+                                width_ratio: 1.4143835616438356,
+                                density: 0.008598452278589854,
+                            },
+                        ],
+                    },
+                    PeaksBySpecies {
+                        species: "total",
+                        peaks: &[
+                            Peak {
+                                freq_ratio: 0.10030395136778116,
+                                width_ratio: 2.231003039513678,
+                                density: 0.011454024817053769,
+                            },
+                            Peak {
+                                freq_ratio: 0.46200607902735563,
+                                width_ratio: 0.08814589665653495,
+                                density: 0.08208717785555202,
+                            },
+                            Peak {
+                                freq_ratio: 0.5927051671732523,
+                                width_ratio: 0.0364741641337386,
+                                density: 0.060451797645561564,
+                            },
+                            Peak {
+                                freq_ratio: 0.7993920972644377,
+                                width_ratio: 0.0668693009118541,
+                                density: 0.07381482659879096,
+                            },
+                            Peak {
+                                freq_ratio: 0.8875379939209727,
+                                width_ratio: 0.0182370820668693,
+                                density: 0.20362710785873367,
+                            },
+                            Peak {
+                                freq_ratio: 1.0,
+                                width_ratio: 0.0243161094224924,
+                                density: 0.3181673560292714,
+                            },
+                            Peak {
+                                freq_ratio: 1.082066869300912,
+                                width_ratio: 0.02127659574468085,
+                                density: 0.24021635380209988,
+                            },
+                            Peak {
+                                freq_ratio: 1.2127659574468086,
+                                width_ratio: 0.8814589665653495,
+                                density: 0.010181355392936684,
+                            },
+                        ],
+                    },
+                ],
+            },
+            PeaksByTemp {
+                temp: 300,
+                formatted_temp: "300K",
+                peaks_by_species: &[
+                    PeaksBySpecies {
+                        species: "Mo",
+                        peaks: &[
+                            Peak {
+                                freq_ratio: 1.0,
+                                width_ratio: 3.7333333333333334,
+                                density: 0.2649708532061473,
+                            },
+                            Peak {
+                                freq_ratio: 5.133333333333334,
+                                width_ratio: 1.7333333333333334,
+                                density: 0.26444091149973503,
+                            },
+                            Peak {
+                                freq_ratio: 6.5,
+                                width_ratio: 0.3333333333333333,
+                                density: 0.16534181240063592,
+                            },
+                            Peak {
+                                freq_ratio: 10.966666666666667,
+                                width_ratio: 0.26666666666666666,
+                                density: 0.21992580816110227,
+                            },
+                            Peak {
+                                freq_ratio: 11.933333333333334,
+                                width_ratio: 0.3,
+                                density: 0.08108108108108109,
+                            },
+                            Peak {
+                                freq_ratio: 13.3,
+                                width_ratio: 1.2666666666666666,
+                                density: 0.0042395336512983575,
+                            },
+                        ],
+                    },
+                    PeaksBySpecies {
+                        species: "S",
+                        peaks: &[
+                            Peak {
+                                freq_ratio: 0.10273972602739725,
+                                width_ratio: 0.386986301369863,
+                                density: 0.1154543101216671,
+                            },
+                            Peak {
+                                freq_ratio: 0.5034246575342466,
+                                width_ratio: 0.1506849315068493,
+                                density: 0.111830183794978,
+                            },
+                            Peak {
+                                freq_ratio: 0.6678082191780822,
+                                width_ratio: 0.04452054794520548,
+                                density: 0.05669169039606523,
+                            },
+                            Peak {
+                                freq_ratio: 0.9006849315068494,
+                                width_ratio: 0.09931506849315068,
+                                density: 0.11493657778928294,
+                            },
+                            Peak {
+                                freq_ratio: 1.0,
+                                width_ratio: 0.023972602739726026,
+                                density: 0.2588661661920787,
+                            },
+                            Peak {
+                                freq_ratio: 1.1267123287671232,
+                                width_ratio: 0.030821917808219176,
+                                density: 0.18172404866683922,
+                            },
+                            Peak {
+                                freq_ratio: 1.2191780821917808,
+                                width_ratio: 0.023972602739726026,
+                                density: 0.1566140305462076,
+                            },
+                            Peak {
+                                freq_ratio: 1.3664383561643836,
+                                width_ratio: 1.0616438356164384,
+                                density: 0.0038829924928811804,
+                            },
+                        ],
+                    },
+                    PeaksBySpecies {
+                        species: "total",
+                        peaks: &[
+                            Peak {
+                                freq_ratio: 0.20134228187919462,
+                                width_ratio: 0.7449664429530202,
+                                density: 0.16901408450704225,
+                            },
+                            Peak {
+                                freq_ratio: 1.0,
+                                width_ratio: 0.2751677852348993,
+                                density: 0.1929384526336099,
+                            },
+                            Peak {
+                                freq_ratio: 1.308724832214765,
+                                width_ratio: 0.09395973154362416,
+                                density: 0.09608334941153772,
+                            },
+                            Peak {
+                                freq_ratio: 1.7651006711409396,
+                                width_ratio: 0.19463087248322147,
+                                density: 0.06926490449546595,
+                            },
+                            Peak {
+                                freq_ratio: 1.9597315436241611,
+                                width_ratio: 0.04697986577181208,
+                                density: 0.156280146633224,
+                            },
+                            Peak {
+                                freq_ratio: 2.208053691275168,
+                                width_ratio: 0.06040268456375839,
+                                density: 0.1912020065599074,
+                            },
+                            Peak {
+                                freq_ratio: 2.389261744966443,
+                                width_ratio: 0.053691275167785234,
+                                density: 0.12135828670654061,
+                            },
+                            Peak {
+                                freq_ratio: 2.6778523489932886,
+                                width_ratio: 1.7181208053691275,
+                                density: 0.003858769052672198,
+                            },
+                        ],
+                    },
+                ],
+            },
+            PeaksByTemp {
+                temp: 600,
+                formatted_temp: "600K",
+                peaks_by_species: &[
+                    PeaksBySpecies {
+                        species: "Mo",
+                        peaks: &[
+                            Peak {
+                                freq_ratio: 0.0911854103343465,
+                                width_ratio: 0.40425531914893614,
+                                density: 0.20359449592811008,
+                            },
+                            Peak {
+                                freq_ratio: 0.46808510638297873,
+                                width_ratio: 0.1337386018237082,
+                                density: 0.24627913507441732,
+                            },
+                            Peak {
+                                freq_ratio: 0.5927051671732523,
+                                width_ratio: 0.0364741641337386,
+                                density: 0.16512215669755687,
+                            },
+                            Peak {
+                                freq_ratio: 1.0,
+                                width_ratio: 0.0243161094224924,
+                                density: 0.2808199943836001,
+                            },
+                            Peak {
+                                freq_ratio: 1.082066869300912,
+                                width_ratio: 0.02735562310030395,
+                                density: 0.09800617803987643,
+                            },
+                            Peak {
+                                freq_ratio: 1.2127659574468086,
+                                width_ratio: 0.5379939209726444,
+                                density: 0.006178039876439202,
+                            },
+                        ],
+                    },
+                    PeaksBySpecies {
+                        species: "S",
+                        peaks: &[
+                            Peak {
+                                freq_ratio: 0.10273972602739725,
+                                width_ratio: 0.4315068493150685,
+                                density: 0.07823960880195599,
+                            },
+                            Peak {
+                                freq_ratio: 0.5034246575342466,
+                                width_ratio: 0.136986301369863,
+                                density: 0.09073621298560174,
+                            },
+                            Peak {
+                                freq_ratio: 0.6678082191780822,
+                                width_ratio: 0.04794520547945205,
+                                density: 0.04998641673458299,
+                            },
+                            Peak {
+                                freq_ratio: 0.9006849315068494,
+                                width_ratio: 0.09931506849315068,
+                                density: 0.11409942950285248,
+                            },
+                            Peak {
+                                freq_ratio: 1.0,
+                                width_ratio: 0.023972602739726026,
+                                density: 0.271665308340125,
+                            },
+                            Peak {
+                                freq_ratio: 1.1267123287671232,
+                                width_ratio: 0.030821917808219176,
+                                density: 0.2045639771801141,
+                            },
+                            Peak {
+                                freq_ratio: 1.2191780821917808,
+                                width_ratio: 0.023972602739726026,
+                                density: 0.1858190709046455,
+                            },
+                            Peak {
+                                freq_ratio: 1.3664383561643836,
+                                width_ratio: 1.1335616438356164,
+                                density: 0.004889975550122249,
+                            },
+                        ],
+                    },
+                    PeaksBySpecies {
+                        species: "total",
+                        peaks: &[
+                            Peak {
+                                freq_ratio: 0.0911854103343465,
+                                width_ratio: 0.3708206686930091,
+                                density: 0.12011740799277489,
+                            },
+                            Peak {
+                                freq_ratio: 0.45288753799392095,
+                                width_ratio: 0.11854103343465046,
+                                density: 0.1648227590878302,
+                            },
+                            Peak {
+                                freq_ratio: 0.5927051671732523,
+                                width_ratio: 0.0425531914893617,
+                                density: 0.08873334838564009,
+                            },
+                            Peak {
+                                freq_ratio: 0.7993920972644377,
+                                width_ratio: 0.0851063829787234,
+                                density: 0.07225107247685708,
+                            },
+                            Peak {
+                                freq_ratio: 0.8875379939209727,
+                                width_ratio: 0.02127659574468085,
+                                density: 0.17204786633551591,
+                            },
+                            Peak {
+                                freq_ratio: 1.0,
+                                width_ratio: 0.0243161094224924,
+                                density: 0.22578460149017834,
+                            },
+                            Peak {
+                                freq_ratio: 1.082066869300912,
+                                width_ratio: 0.0243161094224924,
+                                density: 0.15104989839692934,
+                            },
+                            Peak {
+                                freq_ratio: 1.2127659574468086,
+                                width_ratio: 0.8389057750759878,
+                                density: 0.005193045834274102,
+                            },
+                        ],
+                    },
+                ],
+            },
+        ],
+    },
 ];
